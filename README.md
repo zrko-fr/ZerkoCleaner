@@ -83,7 +83,7 @@ Windows SmartScreen may warn on first launch because the exe is not signed: clic
 Requires **Visual Studio 2022** with the *Desktop development with C++* workload.
 
 ```bat
-git clone https://github.com/<you>/ZerkoCleaner.git
+git clone https://github.com/zrko-fr/ZerkoCleaner.git
 cd ZerkoCleaner
 build.bat
 ```
